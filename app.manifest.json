@@ -5153,7 +5153,8 @@
       "pageTitle": "Portfolio Commercial Pulse",
       "type": "AppPage",
       "displayOnMenu": true,
-      "description": "KPI cards (countSWR): 30-Day OTB RevPAR vs. STLY, NRevPAR, Portfolio RGI Index, Active Parity Undercuts, Pending Co-Pilot Recommendations, pickup pace chart."
+      "description": "KPI cards (countSWR): 30-Day OTB RevPAR vs. STLY, NRevPAR, Portfolio RGI Index, Active Parity Undercuts, Pending Co-Pilot Recommendations, pickup pace chart.",
+      "enabled": true
     },
     {
       "name": "365-Day Pickup & Demand",
@@ -5168,7 +5169,8 @@
       "pageTitle": "365-Day Pickup & Demand",
       "type": "AppPage",
       "displayOnMenu": true,
-      "description": "Searchable HspDemandForecastDay horizon table (findSWR), #activeFilterTagsBar with Clear all, 1d/7d/30d pickup deltas, compression badges, clickable stay date -> stay-date-detail."
+      "description": "Searchable HspDemandForecastDay horizon table (findSWR), #activeFilterTagsBar with Clear all, 1d/7d/30d pickup deltas, compression badges, clickable stay date -> stay-date-detail.",
+      "enabled": true
     },
     {
       "name": "Comp-Set Shopper & Parity",
@@ -5183,7 +5185,8 @@
       "pageTitle": "Comp-Set Shopper & Parity",
       "type": "AppPage",
       "displayOnMenu": true,
-      "description": "HspCompSetSnapshot matrix comparing Direct vs. OTA vs. Weighted Competitors (1n/2n/3n LOS) with red PARITY_UNDERCUT alert chips and OTA market-manager contact (<rapider-phone-input>)."
+      "description": "HspCompSetSnapshot matrix comparing Direct vs. OTA vs. Weighted Competitors (1n/2n/3n LOS) with red PARITY_UNDERCUT alert chips and OTA market-manager contact (<rapider-phone-input>).",
+      "enabled": true
     },
     {
       "name": "Co-Pilot Yield Workbench",
@@ -5198,7 +5201,8 @@
       "pageTitle": "Co-Pilot Yield Workbench",
       "type": "AppPage",
       "displayOnMenu": true,
-      "description": "Exception-first <rapider-kanban> board (NEW_OPPORTUNITY, GUARDRAIL_APPROVAL_NEEDED, APPROVED_PUBLISHING, PUBLISHED_LIVE, DISMISSED_LOCKED) with bulk approve & \"Why This Rate?\" chips."
+      "description": "Exception-first <rapider-kanban> board (NEW_OPPORTUNITY, GUARDRAIL_APPROVAL_NEEDED, APPROVED_PUBLISHING, PUBLISHED_LIVE, DISMISSED_LOCKED) with bulk approve & \"Why This Rate?\" chips.",
+      "enabled": true
     },
     {
       "name": "365-Day Rate & LOS Calendar",
@@ -5213,7 +5217,8 @@
       "pageTitle": "365-Day Rate & LOS Calendar",
       "type": "AppPage",
       "displayOnMenu": true,
-      "description": "Interactive room-type / STR-listing x stay-date grid (HspRateCalendarOverride) showing live BAR, MinLOS, CTA/CTD, orphan-gap badges, and manual lock icons."
+      "description": "Interactive room-type / STR-listing x stay-date grid (HspRateCalendarOverride) showing live BAR, MinLOS, CTA/CTD, orphan-gap badges, and manual lock icons.",
+      "enabled": true
     },
     {
       "name": "Group Displacement & Quotes",
@@ -5228,7 +5233,8 @@
       "pageTitle": "Group Displacement & Quotes",
       "type": "AppPage",
       "displayOnMenu": true,
-      "description": "HspGroupDisplacementEval ledger (CrmOpportunity / HspGroupBlock), displaced transient $, F&B ancillary margin, walkAwayRate, clickable #DSP-... -> displacement-detail."
+      "description": "HspGroupDisplacementEval ledger (CrmOpportunity / HspGroupBlock), displaced transient $, F&B ancillary margin, walkAwayRate, clickable #DSP-... -> displacement-detail.",
+      "enabled": true
     },
     {
       "name": "Open Pricing & Guardrails",
@@ -5243,7 +5249,8 @@
       "pageTitle": "Open Pricing & Guardrails",
       "type": "AppPage",
       "displayOnMenu": true,
-      "description": "HspRateStrategy catalog configuring Decimal128 minFloorRate / maxCeilingRate, Autopilot mode (CO_PILOT vs. BOUNDED_AUTOPILOT), room-type differentials, and orphan-gap rules."
+      "description": "HspRateStrategy catalog configuring Decimal128 minFloorRate / maxCeilingRate, Autopilot mode (CO_PILOT vs. BOUNDED_AUTOPILOT), room-type differentials, and orphan-gap rules.",
+      "enabled": true
     },
     {
       "name": "Compression Events & Signals",
@@ -5258,7 +5265,8 @@
       "pageTitle": "Compression Events & Signals",
       "type": "AppPage",
       "displayOnMenu": true,
-      "description": "HspMarketEventSignal calendar (conventions, stadium concerts, holidays) with demand multiplier tiers and minimum-rate lock protections."
+      "description": "HspMarketEventSignal calendar (conventions, stadium concerts, holidays) with demand multiplier tiers and minimum-rate lock protections.",
+      "enabled": true
     },
     {
       "name": "Forecast vs. Budget & RGI",
@@ -5273,7 +5281,8 @@
       "pageTitle": "Forecast vs. Budget & RGI",
       "type": "AppPage",
       "displayOnMenu": true,
-      "description": "Rolling 30/60/90-day forecast accuracy (MAPE) vs. FinBudget, MPI/ARI/RGI trend scorecard, and human-override vs. algorithm lift audit."
+      "description": "Rolling 30/60/90-day forecast accuracy (MAPE) vs. FinBudget, MPI/ARI/RGI trend scorecard, and human-override vs. algorithm lift audit.",
+      "enabled": true
     },
     {
       "name": "Stay-Date Yield 360",
@@ -5288,7 +5297,8 @@
       "pageTitle": "Stay-Date Yield 360",
       "type": "AppPage",
       "displayOnMenu": false,
-      "description": "Deep stay-date cockpit (?id=...): segment booking curve, unconstrained regrets/denials, comp-set bar chart, explainable AI factor breakdown (projectChannelMessage), Back to Pickup."
+      "description": "Deep stay-date cockpit (?id=...): segment booking curve, unconstrained regrets/denials, comp-set bar chart, explainable AI factor breakdown (projectChannelMessage), Back to Pickup.",
+      "enabled": true
     },
     {
       "name": "Group Displacement Analysis",
@@ -5303,7 +5313,8 @@
       "pageTitle": "Group Displacement Analysis",
       "type": "AppPage",
       "displayOnMenu": false,
-      "description": "Full HspGroupDisplacementEval simulator (?id=...): day-by-day transient displacement waterfall, F&B/meeting profit inputs, AI shoulder-date counter-offer, Back to Quotes."
+      "description": "Full HspGroupDisplacementEval simulator (?id=...): day-by-day transient displacement waterfall, F&B/meeting profit inputs, AI shoulder-date counter-offer, Back to Quotes.",
+      "enabled": true
     },
     {
       "name": "Override Rate / Restriction",
@@ -5318,7 +5329,8 @@
       "pageTitle": "Override Rate / Restriction",
       "type": "AppPage",
       "displayOnMenu": false,
-      "description": "Sliding drawer to set stay-date Decimal128 rate, MinLOS, CTA/CTD, and mandatory override reason code (spawning Home WorkItem if breaching floor/ceiling), try/catch/finally reset, auto-close."
+      "description": "Sliding drawer to set stay-date Decimal128 rate, MinLOS, CTA/CTD, and mandatory override reason code (spawning Home WorkItem if breaching floor/ceiling), try/catch/finally reset, auto-close.",
+      "enabled": true
     },
     {
       "name": "Run New Group RFP Evaluation",
@@ -5333,7 +5345,8 @@
       "pageTitle": "Run New Group RFP Evaluation",
       "type": "AppPage",
       "displayOnMenu": false,
-      "description": "Sliding drawer evaluating proposed group room nights, requested rate, and F&B ancillary spend against live OTB forecast with instant walkAwayRate computation."
+      "description": "Sliding drawer evaluating proposed group room nights, requested rate, and F&B ancillary spend against live OTB forecast with instant walkAwayRate computation.",
+      "enabled": true
     }
   ],
   "workflows": [],
@@ -5535,5 +5548,226 @@
       "displayOnMenu": false,
       "description": "Sliding drawer evaluating proposed group room nights, requested rate, and F&B ancillary spend against live OTB forecast with instant walkAwayRate computation."
     }
-  ]
+  ],
+  "developBuild": {
+    "version": "develop",
+    "buildNumber": "1797130614724",
+    "commitSha": "f141127ca8e2636e4f446ce0a711d90111611cf1",
+    "commitMessage": "feat(design-preview): publish Stage 1 UI preview pages for live review (pre-Stage 2 QA)",
+    "commitDate": "2026-12-13T02:56:42Z",
+    "manifestSha": "eb5df95242c00846817e8d18bc494c80cee2f565",
+    "asyncTemplatesSha": "",
+    "pageShas": {
+      "index.html": "b29b091a79e435c76cab5ec512a5547e2cc040b5",
+      "pages/budget-attribution/budget-attribution.html": "d653dc011b5e180f823d7b68ecf3968a67764637",
+      "pages/compset-parity/compset-parity.html": "d8ffaa638144f3590fa5561de7bd94d7634583b0",
+      "pages/dashboard/dashboard.html": "bf09f2de9a2ab8a8be6a6392d72fa9adf9efd4cc",
+      "pages/displacement-detail/displacement-detail.html": "a5832c754000c085188eb38e0bae105e6b633729",
+      "pages/displacement-drawer/displacement-drawer.html": "0d4a08816fdc638f865d3e632b857c1b03ec6860",
+      "pages/events-signals/events-signals.html": "7473eb6437816556ac11f06361eaf120681a2617",
+      "pages/group-displacement/group-displacement.html": "b5b72950bc202d4b71c81fe31802ab3e852b58da",
+      "pages/pickup-forecast/pickup-forecast.html": "a52088a6667e00c346962084e41099062f499745",
+      "pages/rate-calendar/rate-calendar.html": "03422465901e086a1de202c6e0b98f4e64a9e079",
+      "pages/rate-override-drawer/rate-override-drawer.html": "31db9389e7a41e13712cab037ed75b72b42779c4",
+      "pages/rate-strategies/rate-strategies.html": "76e69186cd4b5167275df5ec719b8ebe5670f035",
+      "pages/recommendations-queue/recommendations-queue.html": "e7bfa013ff2c356a7a4e3123f165bd1e640fbb02",
+      "pages/stay-date-detail/stay-date-detail.html": "4c05e546896eeeb4853459f309c71abf4d284c19"
+    },
+    "assetShas": {
+      ".agents/rules/app-data-models.md": "4731dc7d8a4cb908c45a1ebe971a74eb114e3297",
+      ".agents/rules/app-definition.md": "1480d6698ec378dde143554cc934cd1a96ad8c0b",
+      ".agents/rules/app-metadata.md": "d6c0d01a60ad1946daa6431ef932d3c66663f49b",
+      ".agents/rules/app-page-html.md": "f675b409e483595535a4bfb8198ad6361fc0f349",
+      ".agents/rules/app-page.md": "f876707020cc2a2a389b6b5b01e47f8b71926537",
+      ".agents/rules/app-qa-workflow.md": "a57f9576066f2381d70e4da5d9621c6b4121a4fd",
+      ".agents/rules/app-sample-data.md": "085f5ea83197197c728372a60e9d7f4b076b883f",
+      ".agents/rules/qa-passes/pass-01-routing.md": "7eab6906c9304096779528cd4cd3891421d22b45",
+      ".agents/rules/qa-passes/pass-02-swr.md": "0f3523edc2e4dbefdeed771d2b60cc68fa653793",
+      ".agents/rules/qa-passes/pass-03-data-models.md": "29cd7b5858727e442a3a76c75b9130e781550ddc",
+      ".agents/rules/qa-passes/pass-04-modals.md": "d1ddacfb8019f37fc954f7ca3fdfd3b5562abbe2",
+      ".agents/rules/qa-passes/pass-05-drawers.md": "d228c52e6ccc8aafedfd060b9813c37989d6c272",
+      ".agents/rules/qa-passes/pass-06-responsive.md": "b70f1c866bb63b999ac30d3bddec9f48e229180f",
+      ".agents/rules/qa-passes/pass-07-themes.md": "3a251a8a24596ad792d8832117109d44434c662f",
+      ".agents/rules/qa-passes/pass-08-notifications.md": "dba3b8bda7fc51962875df0cd9c4371eb44360b2",
+      ".agents/rules/qa-passes/pass-09-payloads.md": "40cc4b8c4c7d20373c977d77898ab7c5885b157a",
+      ".agents/rules/qa-passes/pass-10-components.md": "69d11aba4824432be812ec20205ec974b2456bff",
+      ".agents/rules/qa-passes/pass-11-e2e-expectations.md": "0440f4464e79438b2185c654c2a40381c1a869fc",
+      ".agents/rules/qa-passes/pass-12-asset-externalization.md": "3d3884916d6332b1e8fc75ed34dfc1c02c7fd820",
+      ".agents/rules/qa-passes/pass-13-manifest-sync.md": "368fdb29dfde4bb65ce94f0db044f3392467c7e9",
+      ".agents/rules/qa-passes/pass-14-ui-states.md": "4ee89a8287806972922acee628b08c7b6fcd2838",
+      ".agents/rules/qa-passes/pass-15-security.md": "55c8ec9444c503e2451ecf3327b496d1a188a769",
+      ".agents/rules/qa-passes/pass-16-accessibility.md": "b6e692cb5787217c84a5b75db7c27595ef31757b",
+      ".agents/rules/qa-passes/pass-17-input-formatting.md": "87102dff8a1b81022229e264827510e3903d59ee",
+      ".agents/rules/qa-passes/pass-18-kanban-list-views.md": "1b6d0ccc18c3f7fb5cf8d163a58df30abb44b010",
+      ".agents/rules/qa-passes/pass-19-ui-best-practices.md": "e1f56c6e8569bac8c2be634e48febb2ae101b9e3",
+      ".agents/rules/qa-passes/pass-20-search-filters.md": "dd9b64cf122ac5b2594bf4847e0a0848e8f3dfc3",
+      ".agents/rules/qa-passes/pass-21-collapsible-suite-sidebar.md": "c1d7bbe00b914763768854db01b1208077070cf9",
+      ".agents/rules/qa-passes/pass-22-domain-fidelity-anti-clone.md": "1b3f04326b6b29dde7bab4e99ff36bb556d107ec",
+      ".agents/rules/suite-sidebar-navigation.md": "b2b03ae4b0927dc68c7b675b0792c8e9fa98e0c8",
+      ".agents/skills/rapider-design-guided-page-evolution/SKILL.md": "ce9a619ad06ad68306ccebc9e2f7605d226eb9f5",
+      ".agents/skills/rapider-design-guided-page-evolution/references/design-token-and-component-mapping.md": "c1a9db7d2e923237aac2200f82f31fa7aa6e8667",
+      ".agents/skills/rapider-modern-saas-page-craft/SKILL.md": "51d2ab20f74fe4c76282b49672b8828bccd841e2",
+      ".cursorrules": "21b52e50933ef5f3ef85802f76bdd971a8b2e25f",
+      ".windsurfrules": "21b52e50933ef5f3ef85802f76bdd971a8b2e25f",
+      "AGENTS.md": "5afedee2ee4b500ec10aa4a07fcefdb242c7383d",
+      "README.md": "d197eb332114f9600f495be99e8c764947a645e9",
+      "agent_prompts.md": "6afa8f92079f0ba2b65b0067b76d20b7e6460275",
+      "app.build.json": "b745103551115cd9756ff5078365ef6f9d4a4820",
+      "app.build.schema.json": "40e00b3bd74cd88076ce9c01f9a297720484f8cc",
+      "app.manifest.json": "eb5df95242c00846817e8d18bc494c80cee2f565",
+      "assets/themes/rapider-design-system.css": "15b5659253050a3f26bd8c88d7c6095d98607ce9",
+      "assets/themes/rapider-tailwind-theme.css": "0a8822d897677ae06e6c8721e421d9b51ac05a41",
+      "assets/themes/theme-amber-gold.css": "b0492379a51be217da88eb734536f43a69b6b65b",
+      "assets/themes/theme-crimson-rose.css": "ec0f75893ba42c65e45e06e151560c93581f6adc",
+      "assets/themes/theme-default.css": "7133935dc6d476f2d02b40dee887d4dbe0096a39",
+      "assets/themes/theme-emerald-ledger.css": "116ce78ee1ca47803f5676c4051e07100c54b9df",
+      "assets/themes/theme-graphite-minimal.css": "505813063647fbbf21b9c046d45349e6ee30b99b",
+      "assets/themes/theme-nordic-cyan.css": "5d44b0bb1c69c77d33fc1a98adbf7d494e8b474a",
+      "assets/themes/theme-obsidian-compact.css": "eecb44185e6e651bae600bf248299b01ceca770e",
+      "assets/themes/theme-plum-berry.css": "b636487e05efebb3e68d34e336dbfb3ceffd5543",
+      "assets/themes/theme-sage-botanical.css": "ce8eee178b69c49bdb12e9e2007909d4e49bafc3",
+      "assets/themes/theme-sapphire-trust.css": "7af40925095db3efd0894638006219fc28398a87",
+      "assets/themes/theme-teal-horizon.css": "465ba6a6127f7295bbaaba0645f3e2785654a78f",
+      "assets/themes/theme-terracotta-warm.css": "aa912d34fcd6efa35f16bda47eac3c4ac6d12f86",
+      "assets/themes/themes.json": "bcf114076d3bb3bbdf67ce8ebefde15a00c1e400",
+      "data/sample-data.json": "ea3e2a92370b4c8b67e49f511348bdf1d02ae361",
+      "index.html": "b29b091a79e435c76cab5ec512a5547e2cc040b5",
+      "pages/budget-attribution/budget-attribution.html": "d653dc011b5e180f823d7b68ecf3968a67764637",
+      "pages/compset-parity/compset-parity.html": "d8ffaa638144f3590fa5561de7bd94d7634583b0",
+      "pages/dashboard/dashboard.html": "bf09f2de9a2ab8a8be6a6392d72fa9adf9efd4cc",
+      "pages/displacement-detail/displacement-detail.html": "a5832c754000c085188eb38e0bae105e6b633729",
+      "pages/displacement-drawer/displacement-drawer.html": "0d4a08816fdc638f865d3e632b857c1b03ec6860",
+      "pages/events-signals/events-signals.html": "7473eb6437816556ac11f06361eaf120681a2617",
+      "pages/group-displacement/group-displacement.html": "b5b72950bc202d4b71c81fe31802ab3e852b58da",
+      "pages/pickup-forecast/pickup-forecast.html": "a52088a6667e00c346962084e41099062f499745",
+      "pages/rate-calendar/rate-calendar.html": "03422465901e086a1de202c6e0b98f4e64a9e079",
+      "pages/rate-override-drawer/rate-override-drawer.html": "31db9389e7a41e13712cab037ed75b72b42779c4",
+      "pages/rate-strategies/rate-strategies.html": "76e69186cd4b5167275df5ec719b8ebe5670f035",
+      "pages/recommendations-queue/recommendations-queue.html": "e7bfa013ff2c356a7a4e3123f165bd1e640fbb02",
+      "pages/stay-date-detail/stay-date-detail.html": "4c05e546896eeeb4853459f309c71abf4d284c19",
+      "rapider-idea-request.md": "493e580f77aef718f7286ea6d6696b176414f423",
+      "rapider-sow.md": "493e580f77aef718f7286ea6d6696b176414f423",
+      "run-sync.sh": "d56c51f081a4bfced00a2db8801a9613fb009e24",
+      "sample-data.json": "7e7e5f4f968fc890547155d01058bfa3cb423e85",
+      "update-ai-rules.sh": "1b1f313eb61a7b98e29e44b59d99f00e82a33b4d"
+    },
+    "manifestUrl": "https://rapider.nyc3.cdn.digitaloceanspaces.com/app/d8e8bfcb-d9fd-443e-8e7a-8759890622f8/develop/manifest.json?b=1797130614724",
+    "rawManifestUrl": "https://rapider.nyc3.cdn.digitaloceanspaces.com/app/d8e8bfcb-d9fd-443e-8e7a-8759890622f8/develop/manifest.json",
+    "schemaBundleUrl": "https://rapider.nyc3.cdn.digitaloceanspaces.com/app/d8e8bfcb-d9fd-443e-8e7a-8759890622f8/develop/schema-bundle.json?b=1797130614724",
+    "updatedAt": "2026-12-13T02:57:01.429Z",
+    "pagesCount": 13
+  },
+  "githubRepo": {
+    "name": "rapider-app-hotel-revenue-and-yield-management"
+  },
+  "pipeline": {
+    "currentStage": "app-metadata-completed",
+    "statusLabel": "Architecture Manifested",
+    "currentStep": 6,
+    "totalSteps": 14,
+    "progressPercent": 42,
+    "message": "Synchronized from GitHub application manifest",
+    "version": null,
+    "updatedAt": "2026-11-02T09:47:38.396Z",
+    "milestones": [
+      {
+        "key": "submitted",
+        "label": "Idea Submitted",
+        "icon": "fas fa-lightbulb",
+        "status": "completed",
+        "description": "App concept and requirements registered."
+      },
+      {
+        "key": "approved",
+        "label": "Community Approved",
+        "icon": "fas fa-check-circle",
+        "status": "completed",
+        "description": "Idea reviewed, vetted, and approved by community/admins."
+      },
+      {
+        "key": "sow_plan",
+        "label": "SOW & Implementation Plan",
+        "icon": "fas fa-file-contract",
+        "status": "completed",
+        "description": "Requirements analyzed and architecture roadmap generated."
+      },
+      {
+        "key": "sow_approved",
+        "label": "SOW Community Approval",
+        "icon": "fas fa-user-check",
+        "status": "completed",
+        "description": "Human in the loop: Scope of work and architecture roadmap approved by community."
+      },
+      {
+        "key": "queued",
+        "label": "Queued for Build",
+        "icon": "fas fa-layer-group",
+        "status": "completed",
+        "description": "Waiting in line for autonomous agent harness pipeline."
+      },
+      {
+        "key": "manifest",
+        "label": "Architecture Manifested",
+        "icon": "fas fa-cubes",
+        "status": "completed",
+        "description": "GitHub repository and application manifest scaffolded."
+      },
+      {
+        "key": "data_models",
+        "label": "Data Schemas & API Models",
+        "icon": "fas fa-database",
+        "status": "pending",
+        "description": "Data schemas, API definitions, and entity relations generated."
+      },
+      {
+        "key": "backend_api",
+        "label": "Database & API Development",
+        "icon": "fas fa-network-wired",
+        "status": "pending",
+        "description": "Isolated database, OpenAPI endpoints, and mock records implemented."
+      },
+      {
+        "key": "frontend",
+        "label": "Frontend UI Built",
+        "icon": "fas fa-paint-brush",
+        "status": "pending",
+        "description": "Responsive HTML layouts, web components, and pages constructed."
+      },
+      {
+        "key": "workflows",
+        "label": "Workflows & Functions",
+        "icon": "fas fa-diagram-project",
+        "status": "pending",
+        "description": "Rapider workflows, lambda functions, AI step functions, and pub/sub events integrated."
+      },
+      {
+        "key": "testing",
+        "label": "End-to-End Testing",
+        "icon": "fas fa-vial-circle-check",
+        "status": "pending",
+        "description": "Automated test suite, scenario runs, and smoke tests verified."
+      },
+      {
+        "key": "qa_approved",
+        "label": "Release Community Approval",
+        "icon": "fas fa-user-shield",
+        "status": "pending",
+        "description": "Human in the loop: Test results, QA verification, and pre-release build approved by community."
+      },
+      {
+        "key": "versioning",
+        "label": "Version Released",
+        "icon": "fas fa-rocket",
+        "status": "pending",
+        "description": "Immutable release version tagged with locked changelog."
+      },
+      {
+        "key": "deployment",
+        "label": "Live Cloud Deployment",
+        "icon": "fas fa-cloud-upload-alt",
+        "status": "pending",
+        "description": "Application deployed to cloud and available for workspace install."
+      }
+    ]
+  }
 }
